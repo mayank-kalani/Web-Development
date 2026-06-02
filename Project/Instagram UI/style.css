@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+.top{
+    flex-direction: row;
+    color: white;
+    padding: 10px;
+    margin: 50px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.left{
+ display: flex;
+ gap: 50px;
+}
+.middle{
+    display: flex;
+    color: white;
+    padding: 5px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.image img{
+    border-radius: 80%;
+    background-color: white;
+}
+
+.bio{
+    display: flex;
+    color: white;
+    flex-direction: column;
+    margin-left: 15vw;
+}
+#blue{
+    color: rgb(71, 62, 202);
+}
+.button{
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 10px;
+    align-items:center;
+
+}
+#b1{
+    height: 7vh;
+    width: 10vw;
+    color: white;
+    background-color: blue;
+    font-size: larger;
+    padding: 10px;
+    margin: 30px;
+    border: 2px solid white;
+}
+#b2{
+    height: 7vh;
+    width: 10vw;
+    color: white;
+    font-size: larger;
+    padding: 10px;
+    margin: 30px;
+    border: 2px solid black; 
+    border-radius: 2%;
+}
+#b3{
+    height: 5vh;
+    width: 10vw;
+    color: white;
+    font-size: larger;
+    font: bold ;
+    padding: 10px;
+    margin: 30px;
+    border: 2px solid black;
+}
+.images{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    margin: 10px;
+}
+.images img{
+    border-radius: 80%;
+    background-color: white;
+}
+.images h3{
+    margin-left: 30px;
+}

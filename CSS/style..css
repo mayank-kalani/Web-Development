@@ -1,0 +1,107 @@
+/* * = universal selector
+*{
+    background-color: palevioletred;
+}
+h1{
+    background-color: blue;
+} */
+
+/* button:hover{
+    background-color: aqua;
+
+} */
+
+/* *{
+   margin: 0;
+   padding: 0;
+}
+.card{
+    border: 2px solid black; 
+    width: 250px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.img{
+    margin: 25px;
+    text-align: center;
+}
+.text{
+    text-align: center;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+hero img{
+    width: 100vw;
+    height: 80vh;
+    display: block;
+}
+.container{
+    position: relative;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+.centered-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* p { 
+    color: red;
+    }
+
+.box { 
+    color: red;
+}
+#title { 
+    color: red;
+} 
+*{
+    color: red;
+}
+ h1, h2 { 
+    color: red;
+ } 
+ div p { 
+    color: red;
+ } */
+
+
+ h2{
+     font-size: 16px;
+     font-family: Arial, sans-serif;
+     font-weight: bold;        
+     font-style: italic;       
+     text-align: center;      
+     text-decoration: underline;
+     text-transform: uppercase;
+     line-height: 1.6;        
+     letter-spacing: 2px
+    }
+
+    h1.may{
+        border: 2px solid black;
+        padding: 20px;
+        margin: 20px; 
+        border-radius: 10px;
+        /* box-sizing: border-box; */
+        width: 20%;
+    }
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+}
